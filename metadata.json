@@ -1,0 +1,10 @@
+{
+  "name": "MargPath",
+  "description": "Zero-cost open-source navigation, custom speed & hill-grade ETA routing, nearby discovery, elevation profiling, and shortest-path algorithm visualizer for India.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
